@@ -19,3 +19,5 @@ Follow the steps, this is how you install and setup DayZ Tools.
 6. You will now have these folders in your P drive. ( Not "A_temporary_folders_my_projects", these are my projects. )
 
 ![Pdrive](https://github.com/user-attachments/assets/d240cd17-24b1-4b09-b50e-702acd6da537)
+
+Always make backups of your projects wherever you want in your PC/USB/whatever but not in your P drive, so you wont loose them.
