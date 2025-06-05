@@ -12,7 +12,7 @@ Follow the steps, this is how you install and setup DayZ Tools.
 
 4. Close DayZ Tools and open it again so P drive will mount. P drive is where you should make and save all your DayZ projects.
 
-5. Now that the P drive is mount, extract game data.
+5. Now that the P drive is mount, extract game data. You'll need to extract game data every DayZ updates.
 
 ![extract game data](https://github.com/user-attachments/assets/b8c812d1-3805-4bd7-bf1f-c7297cbf3b21)
 
