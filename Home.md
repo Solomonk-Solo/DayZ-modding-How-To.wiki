@@ -2,7 +2,7 @@ Welcome to the DayZ-modding-How-To wiki!
 
 This is a wiki for DayZ modding. It is mainly made for beginners, it will covers DayZ modding basics from DayZ tools installation to pack a mod on steam. As time goes, ill add more and more subjects and details. 
 
-There is the Tools and their setup required to make a mod.
+1.There is the Tools and their setup required to make a mod.
 
 [Tools and Setup for modding](https://github.com/Solomonk-Solo/DayZ-modding-How-To/wiki/Tools-and-Setup-for-modding)
 
