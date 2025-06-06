@@ -1,4 +1,4 @@
-You first need DayZ Tools and i highly recommand pboProject from mikero.
+You first need DayZ Tools and pboProject from mikero.
 
 [DayZ Tools installation and setup](https://github.com/Solomonk-Solo/DayZ-modding-How-To/wiki/DayZ-Tools-installation-and-setup)
 
