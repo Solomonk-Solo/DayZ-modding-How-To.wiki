@@ -4,10 +4,13 @@ Follow the steps, this is how you install and setup pboProject.
 
 https://mikero.bytex.digital/Downloads
 
-2. Make your settings like on the picture.
+2. Make your settings like on the picture (Options part), than clic on "Setup...", a window will pop. Go to next step.
 
 
 ![PBOwindow1](https://github.com/user-attachments/assets/15c73167-78b4-482e-a432-9a43f5833fae)
+
+3. Make your settings like on the picture, copy the line*, than clic on "Warnings & Errors...", a window will pop. Go to next step.
+   *Line to copy on "-X: Exclude From Pbo" *.emat;*.edds;*.ptc;*.c;*.imageset;*.layout;*.ogg;*.png;*.paa;*.rvmat;*.wrp
 
 ![PBOwindow2](https://github.com/user-attachments/assets/a7e38c3d-85a4-4e13-8d51-716d0e5cc4f0)
 
