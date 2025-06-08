@@ -10,7 +10,9 @@ https://mikero.bytex.digital/Downloads
 ![PBOwindow1](https://github.com/user-attachments/assets/15c73167-78b4-482e-a432-9a43f5833fae)
 
 3. Make your settings like on the picture, copy the line.
-   - Line to copy on "-X: Exclude From Pbo" *.emat;*.edds;*.ptc;*.c;*.imageset;*.layout;*.ogg;*.png;*.paa;*.rvmat;*.wrp
+   - Line to copy on "-X: Exclude From Pbo" 
+[pboProject_codeLine.txt](https://github.com/user-attachments/files/20646800/pboProject_codeLine.txt)
+
    - Than clic on "Warnings & Errors...", a window will pop. Go to next step.
 
 ![PBOwindow2](https://github.com/user-attachments/assets/a7e38c3d-85a4-4e13-8d51-716d0e5cc4f0)
