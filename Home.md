@@ -12,4 +12,6 @@ This is a wiki for DayZ modding. It is mainly made for beginners, it will covers
 
 3. Now that you understand what a mod is made of, lets pack a mod!
 
+[Create and pack a mod](https://github.com/Solomonk-Solo/DayZ-modding-How-To/wiki/Create-and-pack-a-mod)
+
 
