@@ -1,12 +1,17 @@
 This mod will only be an example and will have no content, only a main config to show you how to do it and how to pack it.
 
-1. On your P drive, create a folder, name it as you want (only letters, numbers (dont start 0) and _), this will be the files from one addon. On my example, name is "Wiki_mod_files_one".
+1. On your P drive, create a folder, name it as you want (no spaces, only letters, numbers (dont start 0) and _), this will be the files from one addon. On my example, name is "Wiki_mod_files_one".
 
 2. Download that config.txt and save it as config.cpp in the folder you just created in your P drive.
 
 [config.txt](https://github.com/user-attachments/files/20647198/config.txt)
 
 
-3. Change all "Wiki_mod_files_one" to your addon's name and also change author to your name.
+3. Change all "Wiki_mod_files_one" to your addon's name and also change author to your name. Your folder and your class on "class CfgMods" should have the same name. My class is "Wiki_mod_files_one", just like my folder. Save it.
+
+4. On your P drive, create a new folder, name it as you want (no spaces, only letters, numbers (dont start 0) and _) this is gonna be your mod you will publish on steam. Mine is "Wiki_mod_steam". Inside that folder, create two new folders, one named "addons" and the other "keys".
+
+![addons_keys](https://github.com/user-attachments/assets/af18dd55-6752-47b7-a77b-b71b5eed4e25)
+
 
 
