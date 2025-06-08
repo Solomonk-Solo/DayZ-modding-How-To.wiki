@@ -18,3 +18,5 @@ This is the addon's files. (Book 1)
 
 I modified Vanilla ammo damage and made a retexture on the m14, they each got their own config in their folder, but are on the same addon. (Book 1's chapters)
 
+Keys are just a signature to your addons, it is required to be used on servers.
+
