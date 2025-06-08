@@ -10,4 +10,6 @@ This is a wiki for DayZ modding. It is mainly made for beginners, it will covers
 
 [What is a mod made of?](https://github.com/Solomonk-Solo/DayZ-modding-How-To/wiki/What-is-a-mod-made-of%3F)
 
+3. Now that you understand what a mod is made off, lets pack a mod!
+
 
