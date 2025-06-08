@@ -10,7 +10,7 @@ https://mikero.bytex.digital/Downloads
 ![PBOwindow1](https://github.com/user-attachments/assets/15c73167-78b4-482e-a432-9a43f5833fae)
 
 3. Edit your settings like on the picture, copy the line.
-   - Line to copy on "-X: Exclude From Pbo" 
+   - Line to copy on "-X: Exclude From Pbo" ( download following "pboProject_codeLine.txt" and copy/paste it).
 [pboProject_codeLine.txt](https://github.com/user-attachments/files/20646800/pboProject_codeLine.txt)
 
    - Than clic on "Warnings & Errors...", a window will pop. Go to next step.
