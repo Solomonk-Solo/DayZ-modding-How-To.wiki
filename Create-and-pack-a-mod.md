@@ -27,6 +27,20 @@ This mod will only be an example and will have no content, only a main config to
 
 ![key_created](https://github.com/user-attachments/assets/4dc4d3d7-0a16-41b2-89a9-04cf8e0bbb16)
 
+10. Go to your P/yourmod/keys folder, remove those 2 files (keep them somewhere else) and only keep file ".bikey".
+
+![remove_other_keys](https://github.com/user-attachments/assets/6eb5dc74-6a06-4bc1-99cd-4f01f51b250f)
+
+11. Now you got everything ready to publish your mod on steam. On DayZ Tools, open Publisher. On "(new Workshop item)" edit your mod path, it will name the mod according to your mod folder, make it public (unless you want private mod), agree and publish. Once publish, clic on your mod on left (instead of "(new Workshop item)")  edit mod path again, agree and update your mod. 
+
+12. Thats it you have published a mod, you can now suscribe to it on DayZ workshop, and add it to your server. (you will prob struggle finding it on searchbar, just go on workshop and go on your files.
+
+![steamworkshop](https://github.com/user-attachments/assets/4603666f-a03a-4ab2-9b4a-3f8b64780565)
+
+
+Thats it! That was an empty mod but now you know how to make a mod and publish it. Now go read how to do stuff you are looking for.
+
+
 
 
 
