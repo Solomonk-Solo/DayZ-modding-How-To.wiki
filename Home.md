@@ -6,6 +6,6 @@ This is a wiki for DayZ modding. It is mainly made for beginners, it will covers
 
 [Tools and setup for modding](https://github.com/Solomonk-Solo/DayZ-modding-How-To/wiki/Tools-and-setup-for-modding)
 
-2. Now that you have required tools to mod, lets get into modding.
+2. Now that you have required tools to mod, lets understand what is a mod.
 
 
