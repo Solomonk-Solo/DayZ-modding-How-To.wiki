@@ -15,6 +15,9 @@ This mod will only be an example and will have no content, only a main config to
 
 5. Open pboProject and edit your paths. "Mod Folder Output..." is where your addon will be created (P:\Wiki_mod_steam), "Primary Source..." is where your addon is created from (P:\Wiki_mod_files_one). These paths are for my example.
 
+![crunch](https://github.com/user-attachments/assets/054ae2a4-b717-41be-8387-e69b9df384ce)
+
+
 6. Crunch. (it will create the addon). An addon should have been created on your addons folder (on your mod folder).
 
 7. Now you need to sing your pbo. Open DayZ Tools and clic on DS Utils.
