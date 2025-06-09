@@ -8,7 +8,7 @@ Follow the steps, this is how you install and setup DayZ Tools.
 
 3. Change your settings like this picture.
 
-![tool settings](https://github.com/user-attachments/assets/124fd750-eb52-499d-b40b-0f926bc2b468)
+![tool settings](https://github.com/user-attachments/assets/ebbecbd8-b4d9-447d-81ac-2072efa00f73)
 
 4. Close DayZ Tools and open it again so P drive will mount. P drive is where you should make and save all your DayZ projects.
 
