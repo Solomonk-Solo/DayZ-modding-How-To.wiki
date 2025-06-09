@@ -16,7 +16,7 @@ This is the addon's files. (Book 1)
 
 ![main_config](https://github.com/user-attachments/assets/c0bd42eb-e771-465f-a7c4-34d64618c769)
 
-I modified Vanilla ammo damage and made a retexture on the m14, they each got their own config in their folder, but are on the same addon. (Book 1's chapters)
+I modified Vanilla ammo damage and made a retexture on the m14, they each got their own config in their folder, but are on the same addon. (Book 1's chapters, ammo damage is chapter 1 and retexture is chapter 2).
 
 Keys are just a signature to your addons, it is required to be used on servers.
 
