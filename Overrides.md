@@ -12,7 +12,7 @@ As example, let say you want to modify some vanilla ammo damage.
 
 ![override](https://github.com/user-attachments/assets/9d00dc6e-9bc5-4f3c-8548-0c4546fcbfe4)
 
-3. Search the ammo you are looking for (ctrl+f), select the whole class and copy/pase it in your config between {}, under class CfgAmmo. (most of overrides are on "class CfgVehicles", just do it as the original config.cpp).
+3. Search the ammo you are looking for (ctrl+f), select the whole class and copy/paste it in your config between {}, under class CfgAmmo. (most of overrides are on "class CfgVehicles", just do it as the original config.cpp).
 
 ![override_variables](https://github.com/user-attachments/assets/e04e9fa7-64a2-48ec-b54b-78ec429d9ba1)
 
