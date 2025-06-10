@@ -8,7 +8,7 @@ As example, let say you want to modify some vanilla ammo damage.
 
 ![override_class_addons](https://github.com/user-attachments/assets/bdda785a-407f-4291-80c7-f4c8bf93efe6)
 
-2. Here, "DZ_Weapons_Projectiles" is the class we modify. Change that class name with something else, I like to keep same name but just add a word before/after, here I add Wiki. My class is "Wiki_DZ_Weapons_Projectiles". Add the required addon "weapons_projectiles" (DayZ addons doesnt have exaclty same name as their class, they remove caps and DZ).
+2. Here, "DZ_Weapons_Projectiles" is the class we modify. Change that class name with something else, I like to keep same name but just add a word before/after, here I add Wiki. My class is "Wiki_DZ_Weapons_Projectiles". Add the orginal class as required addon "DZ_Weapons_Projectiles".
 
 ![override](https://github.com/user-attachments/assets/9d00dc6e-9bc5-4f3c-8548-0c4546fcbfe4)
 
