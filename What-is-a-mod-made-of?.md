@@ -6,7 +6,7 @@ So, what is an addon made of?
 
 An addon is made of a main config, that can regroup other configs/data/scripts/p3d/whatever you are modding on that same folder.
 
-You can compare a mod to a book saga. Saga's name is your mod's name. There is 2 books (2 addons) on your mod. Each book got multiple chapters, these are book's chapters. (This is example, numbers can change).
+You can compare a mod to a book saga. Saga's name is your mod's name. There is 2 books (2 addons) on your mod. Each book got multiple chapters, these are configs your are making, the things you create/modify. (This is example, numbers can change).
 
 This is the mod. (Saga)
 
