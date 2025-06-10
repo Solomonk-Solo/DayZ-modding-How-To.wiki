@@ -10,7 +10,7 @@ As example, let say you want to modify some vanilla ammo damage.
 
 2. Here, "DZ_Weapons_Projectiles" is the class we modify. Change that class name with something else, I like to keep same name but just add a word before/after, here I add Wiki. My class is "Wiki_DZ_Weapons_Projectiles". Add the orginal class as required addon "DZ_Weapons_Projectiles".
 
-![override](https://github.com/user-attachments/assets/9d00dc6e-9bc5-4f3c-8548-0c4546fcbfe4)
+![overrides_addons_requiredd](https://github.com/user-attachments/assets/e21db494-a7aa-4711-8e68-d83f575ad3b3)
 
 3. Search the ammo you are looking for (ctrl+f), select the whole class and copy/paste it in your config between {}, under class CfgAmmo. (most of overrides are on "class CfgVehicles", just do it as the original config.cpp).
 
