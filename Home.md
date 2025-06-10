@@ -14,7 +14,7 @@ This is a wiki for DayZ modding. It is mainly made for beginners, it will covers
 
 [Create and pack a mod](https://github.com/Solomonk-Solo/DayZ-modding-How-To/wiki/Create-and-pack-a-mod)
 
-4. If you wish to do overrides, to modify some example: clothes stats, backpack cargo size, slots, ect..., look following page.
+4. If you wish to do overrides to modify some example: clothes stats, backpack cargo size, slots, ect..., look following page.
 
 [Overrides](https://github.com/Solomonk-Solo/DayZ-modding-How-To/wiki/Overrides)
 
