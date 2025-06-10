@@ -22,4 +22,7 @@ As example, let say you want to modify some vanilla ammo damage.
 
 Thats it! Thats how you override classes on config.cpp. Just use same method for any class you wish to modify. Same process with mods addons. I'll make few samples.
 
+[Wiki_mod_files_one.zip](https://github.com/user-attachments/files/20663571/Wiki_mod_files_one.zip)
+
+
 
